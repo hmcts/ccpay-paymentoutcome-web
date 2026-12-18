@@ -3262,11 +3262,11 @@ __metadata:
   linkType: hard
 
 "@snyk/protect@npm:^1.1081.0":
-  version: 1.1264.0
-  resolution: "@snyk/protect@npm:1.1264.0"
+  version: 1.1310.0
+  resolution: "@snyk/protect@npm:1.1310.0"
   bin:
     snyk-protect: bin/snyk-protect
-  checksum: 10/4cb7f8ef48ebc19f918bbde8a1e69ddc2473a0ae2dbb51fb3209b6849e829ec38e4e7ec1814a07a6b3edb339d431ae8fe5047b4b087fc0d80c6f19fcc705139d
+  checksum: 10/0e731e05d81f7846474e5db0f9a1a27167c5b44cd5763a6bfd566c789faef16c7228edbeb292537c582187702d4d9ea4719a09a2ac473a384d26c12a5c95021e
   languageName: node
   linkType: hard
 
