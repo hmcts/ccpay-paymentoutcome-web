@@ -138,7 +138,7 @@
     "cookie": "^0.7.0",
     "brace-expansion": "1.1.22",
     "form-data": "~2.5.4",
-    "axios": "^1.15.1",
+    "axios": "^1.22.0",
     "proxy-addr": "^2.0.8",
     "@opentelemetry/instrumentation-http": "0.222.0",
     "protobufjs": "^7.6.6",
